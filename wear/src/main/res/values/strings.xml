@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AnkiWear</string>
+    <string name="tile_label">Anki карточки</string>
+    <string name="complication_label">Anki на сегодня</string>
+</resources>

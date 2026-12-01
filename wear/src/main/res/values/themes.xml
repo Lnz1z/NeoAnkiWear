@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AnkiWear" parent="android:Theme.DeviceDefault" />
+
+    <style name="Theme.AnkiWear.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#000000</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_anki_tile</item>
+        <item name="postSplashScreenTheme">@style/Theme.AnkiWear</item>
+    </style>
+</resources>
